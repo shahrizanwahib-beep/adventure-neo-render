@@ -1,0 +1,13 @@
+{
+  "name": "adventure-multiplayer-prototype",
+  "private": true,
+  "scripts": {
+    "start": "node server.cjs"
+  },
+  "dependencies": {
+    "ws": "^8.19.0"
+  },
+  "engines": {
+    "node": ">=22 <25"
+  }
+}
